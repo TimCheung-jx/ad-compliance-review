@@ -6,7 +6,7 @@
 
 ## 中文说明
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
 > 资深广告合规审查员，依据《广告法》《互联网广告管理办法》等法律法规，对广告文案、素材、落地页进行全链路合规性审查与风险定级。
