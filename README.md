@@ -1,5 +1,11 @@
 # 广告合规审查技能 (Ad Compliance Review)
 
+[中文](#中文说明) · [English](#english)
+
+---
+
+## 中文说明
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
@@ -146,3 +152,33 @@ MIT License
 ---
 
 **免责声明**：本技能提供的审查意见仅供参考，不构成正式法律意见。重大广告决策请咨询专业律师。
+
+---
+
+## English
+
+> **China Ad Compliance Review Expert Skill** — reviews advertising copy, creative assets, landing pages, and campaign plans under China's Advertising Law, Internet Advertising Measures, Anti-Unfair Competition Law, and Consumer Rights Protection Law.
+
+### Features
+
+- **End-to-end review**: Entity qualifications, substantive ad content, presentation/format rules (ad labeling, one-click close), landing-page consistency, competition compliance, and IP licensing.
+- **4-tier risk rating**: Red (do not publish) / Orange (revise before publishing) / Yellow (refine wording) / Blue (regulatory watchpoint).
+- **Sector coverage**: Healthcare, pharmaceuticals, food/supplements, finance, education, and more.
+- **Structured 3-part output**: `[Conclusion]`, `[Analysis]`, and `[Compliance Recommendations]` (with actionable copy alternatives for red-risk ads).
+
+### Installation
+
+```bash
+# Option 1: via ClawHub
+openclaw skills install ad-compliance-review
+
+# Option 2: manual install
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/TimCheung-jx/ad-compliance-review.git
+```
+
+### License & Disclaimer
+
+MIT License · Author: **[TimCheung-jx](https://github.com/TimCheung-jx)**
+
+**Disclaimer**: For informational reference only; does not constitute formal legal advice. Consult qualified legal counsel for high-stakes campaigns.
